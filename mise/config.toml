@@ -2,6 +2,10 @@
 # file, so `mise use -g <tool>` records the tool here.
 min_version = "2026.10.0"
 
+[settings]
+minimum_release_age = "2d"
+minimum_release_age_excludes = ["npm:@openai/codex", "claude", "antigravity-cli"]
+
 [tools]
 ripgrep = "latest"
 go = "latest"
@@ -21,6 +25,7 @@ zellij = "latest"
 "npm:@openai/codex" = "latest"
 claude = "latest"
 herdr = "latest"
+antigravity-cli = "latest"
 
 # Linked files edit the repository directly. Git and SSH settings are copied
 # instead, because other programs add credentials and private hosts to them.
